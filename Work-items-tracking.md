@@ -12,8 +12,9 @@
 1. **Domain layer testing**
 - 1. Entities tests
 - - 1. PackingList entity tests
-- - - 1. List name **should** not be either null, empty or white space(s).
+- - - 1. List name **should not** be either null, empty or white space(s).
 - 2. **Value objects**
 - - 1. PackingListName
-- - - 1. Packing list name's **should** capable of being implicitly converted from **value object** to **string**.
-- - - 2. Packing list name's **should** capable of being implicitly converted from **value object** to **value object **.
+- - - 1. Packing list name **should** capable of being implicitly converted from **value object** to **string**.
+- - - 2. Packing list name **should** capable of being implicitly converted from **string** to **value object**.
+- - - 3. Packing list name **should not** be either null, empty or white space(s).
