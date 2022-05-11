@@ -9,6 +9,7 @@
 2. Encapsulation abuse in PackIt.Domain.Entities.PackingList class. [issue \#3](https://github.com/AhmedShabaanHelwa/PackItKata/issues/3)
 
 ## Testing
+>This is a direct exercise of TDD for me and I tried my best to recall knowledge gained from the MarsRover TDD Kata.
 1. **Domain layer testing**
 - 1. Entities tests
 - - 1. PackingList entity tests
